@@ -1,0 +1,14 @@
+*.gem
+Gemfile.lock
+.bundle/
+vendor/bundle/
+coverage/
+tmp/
+pkg/
+*.log
+.env
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
