@@ -153,8 +153,8 @@ client = AigcDetect::Client.new('sk-zq-xxxx', transport: ->(method, url, headers
 ## 本地开发
 
 ```bash
-git clone https://github.com/sjzjia/aigc-detect-api-ruby.git
-cd aigc-detect-api-ruby
+git clone https://github.com/sjzjia/zhuque-detect-api-ruby.git
+cd zhuque-detect-api-ruby
 bundle install
 rake test     # 单元测试，用注入的 transport 打桩，不访问真实接口
 ```

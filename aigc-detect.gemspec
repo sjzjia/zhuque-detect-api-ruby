@@ -13,8 +13,8 @@ Gem::Specification.new do |spec|
   spec.metadata = {
     'homepage_uri' => 'https://sbnew.top',
     'documentation_uri' => 'https://sbnew.top/docs',
-    'source_code_uri' => 'https://github.com/sjzjia/aigc-detect-api-ruby',
-    'changelog_uri' => 'https://github.com/sjzjia/aigc-detect-api-ruby/releases',
+    'source_code_uri' => 'https://github.com/sjzjia/zhuque-detect-api-ruby',
+    'changelog_uri' => 'https://github.com/sjzjia/zhuque-detect-api-ruby/releases',
     'rubygems_mfa_required' => 'true'
   }
 
